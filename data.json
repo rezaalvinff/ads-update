@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T20:09:36.593692+00:00",
+  "updated": "2026-11-29T07:32:57.899726+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
-      "status": "gagal update, menampilkan data sebelumnya",
+      "status": "ok",
       "items": [
         {
           "title": "Custom Attribution Setup in Events Manager",
