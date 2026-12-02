@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-01T02:15:27.502212+00:00",
+  "updated": "2026-12-02T02:42:42.195503+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
       "status": "ok",
       "items": [
+        {
+          "title": "Don’t Assume Intent From a Meta Ads Action",
+          "link": "https://www.jonloomer.com/assume-intent-meta-ads/",
+          "date": "2026-12-01T14:30:57+00:00",
+          "excerpt": "Meta advertisers often assume a click, ThruPlay, or lead reflects intent. Here's why the algorithm is literal and how to avoid that mistake.",
+          "label": "Meta Ads"
+        },
         {
           "title": "Promote Up to 5 Posts in a Single Ad",
           "link": "https://www.jonloomer.com/qvt/promote-up-to-5-posts/",
@@ -277,13 +284,6 @@
           "link": "https://www.jonloomer.com/15-years-facebook-meta-advertising/",
           "date": "2026-08-05T07:28:23+00:00",
           "excerpt": "A year-by-year look at how Facebook and Meta advertising evolved from 2011 to 2026, based on 15 years of firsthand coverage.",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "Should You Start with Fewer Ads?",
-          "link": "https://www.jonloomer.com/qvt/start-with-fewer-ads/",
-          "date": "2026-08-03T13:30:58+00:00",
-          "excerpt": "The dominant strategy right now is to start a campaign with a high volume of ads. While the intent might be right, I don’t believe in the execution. Let me explain why it makes sense for most advertisers to start with a…",
           "label": "Meta Ads"
         }
       ]
