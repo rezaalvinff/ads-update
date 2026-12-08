@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-08T02:05:59.140546+00:00",
+  "updated": "2026-12-08T18:35:17.911944+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
       "status": "ok",
       "items": [
+        {
+          "title": "Check Your Breakdowns: Meta May Be Using AI Text You Turned Off",
+          "link": "https://www.jonloomer.com/meta-ai-generated-text-turned-off/",
+          "date": "2026-12-08T12:30:18+00:00",
+          "excerpt": "Meta may be using AI-generated text in your ads even after you turned it off. Here's how to check your breakdowns and what fixed it for me.",
+          "label": "Meta Ads"
+        },
         {
           "title": "Customer Lifecycle Strategy Updates",
           "link": "https://www.jonloomer.com/qvt/customer-lifecycle-strategy-updates/",
@@ -277,13 +284,6 @@
           "link": "https://www.jonloomer.com/qvt/custom-attribution/",
           "date": "2026-08-10T13:30:53+00:00",
           "excerpt": "Some advertisers have a new option when selecting the attribution model. In addition to Standard and Incremental attribution, there’s an option for Custom. This could be worth considering, depending on your setup. What…",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "Meta Tests Sequenced Events and Preferred Lead Answers for Lead Quality",
-          "link": "https://www.jonloomer.com/meta-tests-sequenced-events-preferred-lead-answers/",
-          "date": "2026-08-07T21:50:10+00:00",
-          "excerpt": "Meta is testing Sequenced Events and Preferred Lead Answers to help advertisers improve lead quality from instant forms.",
           "label": "Meta Ads"
         }
       ]
