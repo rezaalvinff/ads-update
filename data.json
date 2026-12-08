@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-07T08:20:55.044084+00:00",
+  "updated": "2026-12-08T02:05:59.140546+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
       "status": "ok",
       "items": [
+        {
+          "title": "Customer Lifecycle Strategy Updates",
+          "link": "https://www.jonloomer.com/qvt/customer-lifecycle-strategy-updates/",
+          "date": "2026-12-07T14:30:46+00:00",
+          "excerpt": "Meta made some updates to Customer Lifecycle Strategy. It’s not clear if these are official changes or if some advertisers are seeing different versions. If you’re not familiar with Customer Lifecycle Strategy, it’s a…",
+          "label": "Meta Ads"
+        },
+        {
+          "title": "28-Day Conversion Window for Value Optimization of App Ads",
+          "link": "https://www.jonloomer.com/qvt/28-day-conversion-window-value-optimization-app-ads/",
+          "date": "2026-12-07T12:30:07+00:00",
+          "excerpt": "28-day optimization is back. Well, sort of… The update is for app promotion when you want purchases. Advertisers focused on in-app purchases can optimize for the number or value of conversions. If you optimize for…",
+          "label": "Meta Ads"
+        },
         {
           "title": "Don’t Assume Intent From a Meta Ads Action",
           "link": "https://www.jonloomer.com/assume-intent-meta-ads/",
@@ -270,20 +284,6 @@
           "link": "https://www.jonloomer.com/meta-tests-sequenced-events-preferred-lead-answers/",
           "date": "2026-08-07T21:50:10+00:00",
           "excerpt": "Meta is testing Sequenced Events and Preferred Lead Answers to help advertisers improve lead quality from instant forms.",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "Exclusion-Only Custom Audiences",
-          "link": "https://www.jonloomer.com/exclusion-only-custom-audiences/",
-          "date": "2026-08-07T18:18:13+00:00",
-          "excerpt": "Learn how to create and use exclusion-only custom audiences in Meta Ads, including limitations, targeting restrictions, and use cases.",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "15 Years of Facebook and Meta Advertising",
-          "link": "https://www.jonloomer.com/15-years-facebook-meta-advertising/",
-          "date": "2026-08-05T07:28:23+00:00",
-          "excerpt": "A year-by-year look at how Facebook and Meta advertising evolved from 2011 to 2026, based on 15 years of firsthand coverage.",
           "label": "Meta Ads"
         }
       ]
