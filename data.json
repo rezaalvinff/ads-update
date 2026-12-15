@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-14T14:15:21.719677+00:00",
+  "updated": "2026-12-15T13:59:12.036292+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
-      "status": "gagal update, menampilkan data sebelumnya",
+      "status": "ok",
       "items": [
+        {
+          "title": "Should You Turn Off Meta’s Automatic Events?",
+          "link": "https://www.jonloomer.com/should-you-turn-off-meta-automatic-events/",
+          "date": "2026-12-15T12:30:31+00:00",
+          "excerpt": "Meta's Automatic Events could count conversions twice. Here's how to review them and decide whether to turn the feature off.",
+          "label": "Meta Ads"
+        },
+        {
+          "title": "Value Rules for Placements Update When Lowering Bids",
+          "link": "https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/",
+          "date": "2026-12-14T14:30:01+00:00",
+          "excerpt": "Your value rules for placements are changing. It’s debatable how big this change is, and I’ll address it at the bottom. But some advertisers will not like this update. Let’s take a closer look… What Is Changing As you…",
+          "label": "Meta Ads"
+        },
+        {
+          "title": "Lead Quality Preference",
+          "link": "https://www.jonloomer.com/qvt/lead-quality-preference/",
+          "date": "2026-12-14T12:30:41+00:00",
+          "excerpt": "This could be a huge update to lead generation… Some advertisers are seeing a new option when optimizing for qualified leads using instant forms: Lead Quality Preference. I don’t have this feature yet, so thanks to…",
+          "label": "Meta Ads"
+        },
         {
           "title": "Check Your Breakdowns: Meta May Be Using AI Text You Turned Off",
           "link": "https://www.jonloomer.com/meta-ai-generated-text-turned-off/",
@@ -263,27 +284,6 @@
           "link": "https://www.jonloomer.com/qvt/predicted-lifetime-value-pltv/",
           "date": "2026-08-17T13:30:48+00:00",
           "excerpt": "Predicted Lifetime Value (or pLTV) value optimization helps you acquire high-value customers using your own long-term value predictions. Here is what I’ve learned from Meta’s developer documentation on the feature… How…",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "ChatGPT Ads Get Automated Bidding, Placements, and URL Parameters",
-          "link": "https://www.jonloomer.com/chatgpt-ads-automated-bidding-placements-url-parameters/",
-          "date": "2026-08-13T11:30:13+00:00",
-          "excerpt": "ChatGPT ads now include automated bidding, placement controls, and new URL parameters for third-party tracking.",
-          "label": "ChatGPT Ads"
-        },
-        {
-          "title": "Meta Ads AI Connectors Get More Security Controls",
-          "link": "https://www.jonloomer.com/meta-ads-ai-connectors-security-controls/",
-          "date": "2026-08-11T11:30:17+00:00",
-          "excerpt": "Meta adds more security controls for AI Connectors, giving advertisers better ways to limit access to ad accounts and sensitive actions.",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "What is Custom Attribution?",
-          "link": "https://www.jonloomer.com/qvt/custom-attribution/",
-          "date": "2026-08-10T13:30:53+00:00",
-          "excerpt": "Some advertisers have a new option when selecting the attribution model. In addition to Standard and Incremental attribution, there’s an option for Custom. This could be worth considering, depending on your setup. What…",
           "label": "Meta Ads"
         }
       ]
