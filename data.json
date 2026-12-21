@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-21T05:45:35.803404+00:00",
+  "updated": "2026-12-21T15:30:49.106172+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
       "status": "ok",
       "items": [
+        {
+          "title": "Facebook Reel Overlay Placement",
+          "link": "https://www.jonloomer.com/qvt/facebook-reel-overlay-placement/",
+          "date": "2026-12-21T14:30:54+00:00",
+          "excerpt": "Under in-stream placements, there’s a new one you may not recognize: Facebook Reel Overlay. What is it? Let’s take a closer look… An Old Placement With a New Name If you’re observant, you also know that a placement is…",
+          "label": "Meta Ads"
+        },
         {
           "title": "Should You Turn Off Meta’s Automatic Events?",
           "link": "https://www.jonloomer.com/should-you-turn-off-meta-automatic-events/",
@@ -277,13 +284,6 @@
           "link": "https://www.jonloomer.com/15-years-of-jonloomer-com/",
           "date": "2026-08-18T11:30:29+00:00",
           "excerpt": "Fifteen years after a layoff led me to start jonloomer.com, I look back at how the website became a business and changed my life.",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "What is Predicted Lifetime Value (pLTV)?",
-          "link": "https://www.jonloomer.com/qvt/predicted-lifetime-value-pltv/",
-          "date": "2026-08-17T13:30:48+00:00",
-          "excerpt": "Predicted Lifetime Value (or pLTV) value optimization helps you acquire high-value customers using your own long-term value predictions. Here is what I’ve learned from Meta’s developer documentation on the feature… How…",
           "label": "Meta Ads"
         }
       ]
