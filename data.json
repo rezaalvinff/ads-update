@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-22T00:40:31.479281+00:00",
+  "updated": "2026-12-22T14:09:02.682950+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
       "status": "ok",
       "items": [
+        {
+          "title": "Match More Events to Your Customers: How Meta’s New Feature Works",
+          "link": "https://www.jonloomer.com/match-more-events-to-your-customers/",
+          "date": "2026-12-22T12:30:21+00:00",
+          "excerpt": "Meta uses a 90-day cookie to match more events to your customers. Here’s how it works and what it means for ad reporting.",
+          "label": "Meta Ads"
+        },
         {
           "title": "Facebook Reel Overlay Placement",
           "link": "https://www.jonloomer.com/qvt/facebook-reel-overlay-placement/",
@@ -277,13 +284,6 @@
           "link": "https://www.jonloomer.com/meta-removing-placement-controls-ad-sets/",
           "date": "2026-08-20T11:30:36+00:00",
           "excerpt": "Meta is removing placement controls from ad sets, including exclusions by placement, platform, device, and operating system.",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "15 Years of jonloomer.com",
-          "link": "https://www.jonloomer.com/15-years-of-jonloomer-com/",
-          "date": "2026-08-18T11:30:29+00:00",
-          "excerpt": "Fifteen years after a layoff led me to start jonloomer.com, I look back at how the website became a business and changed my life.",
           "label": "Meta Ads"
         }
       ]
