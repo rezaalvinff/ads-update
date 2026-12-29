@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-28T22:32:48.364312+00:00",
+  "updated": "2026-12-29T07:14:21.198783+00:00",
   "sources": {
     "meta": {
       "source": "Jon Loomer",
       "site": "https://www.jonloomer.com",
-      "status": "gagal update, menampilkan data sebelumnya",
+      "status": "ok",
       "items": [
+        {
+          "title": "Call Transcriptions for Call Ads",
+          "link": "https://www.jonloomer.com/qvt/call-transcriptions-call-ads/",
+          "date": "2026-12-28T14:30:31+00:00",
+          "excerpt": "This is an important update if you run call ads… In Advertising Settings, I’m seeing a new section in one ad account for “Call Settings.” It allows you to “manage how Meta transcribes calls from your call ads.” Let’s…",
+          "label": "Meta Ads"
+        },
         {
           "title": "Match More Events to Your Customers: How Meta’s New Feature Works",
           "link": "https://www.jonloomer.com/match-more-events-to-your-customers/",
@@ -277,13 +284,6 @@
           "link": "https://www.jonloomer.com/qvt/15-discontinued-facebook-ads-features/",
           "date": "2026-08-24T13:30:06+00:00",
           "excerpt": "Here are 15 discontinued features from 15 years of Facebook ads… 1. Power Editor. 2. Facebook Exchange (or FBX). 3. Partner Categories for targeting based on buying habits from data mining partners. 4. Separate offsite…",
-          "label": "Meta Ads"
-        },
-        {
-          "title": "Meta Is Removing Placement Controls From Ad Sets",
-          "link": "https://www.jonloomer.com/meta-removing-placement-controls-ad-sets/",
-          "date": "2026-08-20T11:30:36+00:00",
-          "excerpt": "Meta is removing placement controls from ad sets, including exclusions by placement, platform, device, and operating system.",
           "label": "Meta Ads"
         }
       ]
